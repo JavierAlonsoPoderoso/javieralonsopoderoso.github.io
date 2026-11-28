@@ -22,7 +22,7 @@
 
   <!-- HERO DE SUB-PÁGINA -->
   <header class="sub-hero dev-hero page-offset">
-    <p class="sub-hero-mode dev">MODE 02 · DESARROLLO</p>
+    <p class="sub-hero-mode dev">PROGRAMACIÓN</p>
     <h1>Game Dev</h1>
     <p class="sub-hero-desc">
       Proyectos centrados en gameplay systems, prototipos y desarrollo backend.
@@ -34,7 +34,7 @@
        SECCIÓN DE PROYECTOS
        Para añadir un proyecto:
        1. Copia la PLANTILLA de abajo (sin las marcas de comentario)
-       2. Cambia data-id y el id en onclick (ej: dev-001)
+       2. Cambia data-id y el id en onclick (ej: dev-002)
        3. Añade el objeto con ese mismo id en PROJECTS_DEV (final del archivo)
        ══════════════════════════════════════════════════════ -->
   <section class="projects-section">
@@ -49,8 +49,8 @@
     <div class="projects-grid">
 
       <!-- PLANTILLA (copia y pega dentro de .projects-grid)
-      <article class="project-card" data-id="dev-001"
-        onclick="openFlyout(PROJECTS_DEV['dev-001'])">
+      <article class="project-card" data-id="dev-002"
+        onclick="openFlyout(PROJECTS_DEV['dev-002'])">
         <div class="project-card-thumb">CAPTURA / GIF</div>
         <p class="project-card-type">JAVA · MINECRAFT MOD</p>
         <h3>Título del proyecto</h3>
@@ -62,14 +62,23 @@
       </article>
       -->
 
-      <!-- PLACEHOLDER — se queda hasta que añadas el primer proyecto real -->
-      <article class="project-card project-card-empty">
-        <div class="project-card-thumb">PRÓXIMAMENTE</div>
-        <p class="project-card-type">EN PROGRESO</p>
-        <h3>Nuevo proyecto Dev</h3>
-        <p>Se añadirá cuando esté jugable y documentado.</p>
+      <!-- MR THREE ANGLES -->
+      <article class="project-card" data-id="dev-001"
+        onclick="openFlyout(PROJECTS_DEV['dev-001'])">
+        <!-- Cuando tengas captura o GIF, sustituye el texto por:
+             <img src="assets/images/mr-three-angles.png" alt="Mr Three Angles"> -->
+        <div class="project-card-thumb">CAPTURA PRÓXIMAMENTE</div>
+        <p class="project-card-type">JUEGO 3D LOW POLY · EN DESARROLLO</p>
+        <h3>Mr Three Angles</h3>
+        <p>
+          Haces recados en un pueblo de campo mientras descubres que hay una
+          secta cerca. Sin saberlo, tu personaje va cambiando de forma.
+        </p>
         <div class="project-card-footer">
-          <div class="project-card-tags"><span>WIP</span></div>
+          <div class="project-card-tags">
+            <span>Low poly</span><span>Blender</span><span>Gameplay systems</span>
+          </div>
+          <span style="font-size:0.8rem; color:var(--text-muted)">Ver detalles →</span>
         </div>
       </article>
 
@@ -86,13 +95,36 @@
   <script>
     const PROJECTS_DEV = {
 
-      // 'dev-001': {
-      //   type: 'JAVA · MINECRAFT MOD',
-      //   title: 'Título',
-      //   desc: 'Descripción larga.',
-      //   tags: ['Java', 'Forge'],
-      //   links: [ { label: 'Ver en GitHub', url: '#', icon: 'github' } ]
-      // }
+      'dev-001': {
+        type: 'JUEGO 3D LOW POLY · EN DESARROLLO',
+        title: 'Mr Three Angles',
+        desc: 'Juego 3D low poly ambientado en un pequeño pueblo de campo con tres casas y un granero. ' +
+              'Cumples tareas para los aldeanos mientras encuentras pistas de que hay una secta cerca. ' +
+              'Los personajes son formas geométricas: triángulos, cuadrados para quienes se unen "voluntariamente" ' +
+              'y pentágonos para quienes ya pertenecen. El protagonista va cambiando de forma sin saber por qué, ' +
+              'manipulado para creer que es algo bueno.',
+        // Añade aquí el motor y el lenguaje cuando quieras, por ejemplo: 'Unity', 'C#'
+        tags: ['Blender', 'Low poly'],
+        extra: `
+          <div class="flyout-divider"></div>
+          <p class="flyout-meta-label">Sistemas</p>
+          <div class="flyout-tags">
+            <span class="tag-chip">Misiones</span>
+            <span class="tag-chip">Inventario</span>
+            <span class="tag-chip">Ciclo día y noche</span>
+            <span class="tag-chip">Diálogos ES / EN</span>
+            <span class="tag-chip">Audio</span>
+            <span class="tag-chip">Partículas</span>
+            <span class="tag-chip">Correr, saltar, agacharse</span>
+            <span class="tag-chip">Coger y usar objetos</span>
+          </div>
+        `
+        // Cuando exista build o repositorio, añade:
+        // links: [
+        //   { label: 'Jugar en itch.io', url: '#', icon: 'itch' },
+        //   { label: 'Ver en GitHub',    url: '#', icon: 'github' }
+        // ]
+      }
 
     };
   </script>
