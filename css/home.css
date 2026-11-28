@@ -1,54 +1,94 @@
-.hero {
-    min-height: 100vh;
-    background:
-    radial-gradient(circle at top, rgba(94, 162, 255, 0.2), transparent 40%),
-    #0d1117;
+/* ============================================================
+   home.css — añadidos solo para index.html
+   Guárdalo como css/home.css. No toca nada de main.css.
+   ============================================================ */
+
+/* Tarjeta principal (Game Dev) más ancha que las otras dos */
+.mode-card.primary {
+  flex: 2 1 380px;
+  border-color: rgba(107, 159, 212, 0.35);
 }
 
-.hero-content {
-    max-width: 1200px;
-    margin: auto;
-    padding: 5rem 5%;
+/* ── Proyecto destacado ──────────────────────────────────── */
+.featured-section {
+  padding: 0 6% 7rem;
 }
 
-.tag {
-    color: #5ea2ff;
-    font-weight: 700;
-    letter-spacing: 3px;
-    margin-bottom: 1rem;
+.featured {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 3rem;
+  padding: 2.5rem;
+  border-radius: var(--card-radius);
+  border: 1px solid var(--border);
+  background: var(--bg-surface);
 }
 
-.hero-content h2 {
-    font-size: 4rem;
-    line-height: 1.1;
-    margin-bottom: 1.5rem;
+.featured-main h2 {
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  margin: 0.75rem 0 1rem;
 }
 
-.description {
-    max-width: 700px;
-    color: #b8c0cc;
-    font-size: 1.1rem;
-    line-height: 1.7;
+.featured-main p {
+  max-width: 56ch;
+  margin-bottom: 1rem;
 }
 
-.mode-grid {
-    margin-top: 5rem;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+.featured-status {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--dev-accent);
+  color: var(--dev-accent);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.featured-side h3 {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  color: var(--text-secondary);
+}
+
+.featured-systems {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-bottom: 1.75rem;
+}
+
+.featured-systems li {
+  padding-left: 1.1rem;
+  position: relative;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.featured-systems li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.65em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--dev-accent);
+}
+
+.featured-link {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--dev-accent);
+  border-bottom: 1px solid transparent;
+  transition: border-color var(--transition);
+}
+
+.featured-link:hover { border-color: var(--dev-accent); }
+
+@media (max-width: 900px) {
+  .featured {
+    grid-template-columns: 1fr;
     gap: 2rem;
-}
-
-.mode-card {
-    background: rgba(255,255,255,0.03);
-    border: 1px solid rgba(255,255,255,0.08);
-    padding: 2rem;
-    border-radius: 24px;
-    text-decoration: none;
-    color: white;
-    transition: 0.3s;
-}
-
-.mode-card:hover {
-    transform: translateY(-8px);
-    border-color: #5ea2ff;
+    padding: 1.75rem;
+  }
 }

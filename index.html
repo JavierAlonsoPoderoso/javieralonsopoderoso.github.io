@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Javier Alonso — Game Dev · Arte 3D · QA</title>
+  <title>Javier Alonso — Programador de videojuegos junior</title>
+  <meta name="description" content="Portfolio de Javier Alonso Poderoso: programación de videojuegos en Unity y C#, arte 3D en Blender y QA.">
   <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/home.css">
   <!-- Fuentes: Syne (headings) + DM Sans (body) — Open Font License -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,6 +25,7 @@
     <span class="navbar-logo">JAVIER<span>.DEV</span></span>
 
     <ul class="navbar-links">
+      <li><a href="#featured">Proyecto</a></li>
       <li><a href="#about">Sobre mí</a></li>
       <li><a href="#contact">Contacto</a></li>
     </ul>
@@ -33,12 +36,7 @@
 
     <div class="hero-content">
 
-      <!-- Avatar / logo placeholder -->
-      <div class="hero-avatar" aria-label="Logo placeholder">
-        JAP
-      </div>
-
-      <p class="label hero-label">GAME DEV · ARTE 3D · QA TESTER</p>
+      <p class="label hero-label">Programador de videojuegos junior</p>
 
       <h1 class="hero-title">
         <span class="name-main">Javier Alonso</span>
@@ -46,32 +44,32 @@
       </h1>
 
       <p class="hero-tagline">
-        Perfil junior multidisciplinar: sistemas de juego en Unity,
-        arte 3D con estilo anime en Blender y QA estructurado.
-        En formación activa, construyendo proyectos reales en cada área.
+        Programo juegos en Unity y C#, y construyo mis proyectos de principio
+        a fin: sistemas de gameplay, arte 3D con estilo anime en Blender y
+        pruebas de calidad estructuradas.
       </p>
 
-      <!-- Tarjetas de modo — las tres puertas del portfolio -->
+      <!-- Tarjetas: Game Dev primero porque es el perfil principal -->
       <div class="mode-grid">
 
-        <a href="qa.html" class="mode-card qa">
-          <span class="mode-card-number">01 · QA TESTING</span>
-          <h3>QA Testing</h3>
-          <p>Bug reports · Test plans · Metodología · Evidencias visuales</p>
-          <span class="mode-card-arrow">Ver proyectos →</span>
-        </a>
-
-        <a href="dev.html" class="mode-card dev">
-          <span class="mode-card-number">02 · DESARROLLO</span>
+        <a href="dev.html" class="mode-card dev primary">
+          <span class="mode-card-number">Programación</span>
           <h3>Game Dev</h3>
           <p>Unity · Godot · C# · Sistemas de gameplay · GitHub</p>
           <span class="mode-card-arrow">Ver proyectos →</span>
         </a>
 
         <a href="art3d.html" class="mode-card art">
-          <span class="mode-card-number">03 · ARTE 3D</span>
+          <span class="mode-card-number">Arte</span>
           <h3>Arte 3D</h3>
-          <p>Modelado · Render · Animación · Estilo anime/2D en 3D</p>
+          <p>Modelado · Rig · Animación · Estilo flat 2D en 3D</p>
+          <span class="mode-card-arrow">Ver proyectos →</span>
+        </a>
+
+        <a href="qa.html" class="mode-card qa">
+          <span class="mode-card-number">Calidad</span>
+          <h3>QA Testing</h3>
+          <p>Bug reports · Test plans · Evidencias visuales</p>
           <span class="mode-card-arrow">Ver proyectos →</span>
         </a>
 
@@ -79,42 +77,75 @@
     </div>
   </header>
 
-  <!--
-    CARRUSEL ELIMINADO (todos sus slides eran proyectos de ejemplo).
-    Cuando tengas proyectos reales, vuelve a añadir aquí la
-    <section class="carousel-section"> con sus .carousel-slide.
-    El CSS del carrusel sigue en main.css, no hace falta tocarlo.
-  -->
+  <!-- PROYECTO DESTACADO -->
+  <section id="featured" class="featured-section">
+    <div class="featured">
+
+      <div class="featured-main">
+        <span class="featured-status">En desarrollo</span>
+        <h2>Mr Three Angles</h2>
+        <p>
+          Juego 3D low poly en un pequeño pueblo de campo con tres casas y un
+          granero. Haces recados para los aldeanos mientras encuentras pistas
+          de que hay una secta cerca.
+        </p>
+        <p>
+          Los personajes son formas geométricas: triángulos, cuadrados para
+          quienes se unen "voluntariamente" y pentágonos para quienes ya
+          pertenecen. El protagonista va cambiando de forma sin saber por qué.
+        </p>
+
+        <!--
+          Cuando tengas material, añade aquí un vídeo de 60-90 s:
+          <video src="assets/videos/mr-three-angles.mp4"
+                 autoplay loop muted playsinline controls></video>
+        -->
+      </div>
+
+      <div class="featured-side">
+        <h3>Sistemas que incluye</h3>
+        <ul class="featured-systems">
+          <li>Misiones e inventario</li>
+          <li>Ciclo de día y noche</li>
+          <li>Diálogos en español e inglés</li>
+          <li>Audio, partículas y materiales</li>
+          <li>Movimiento: correr, saltar, agacharse, coger y usar objetos</li>
+        </ul>
+        <a href="dev.html" class="featured-link">Ver más en Game Dev →</a>
+      </div>
+
+    </div>
+  </section>
 
   <!-- SOBRE MÍ -->
   <section id="about" class="about-section">
 
     <div class="about-text">
-      <p class="label section-label">SOBRE MÍ</p>
-      <h2>Un perfil<br>multidisciplinar</h2>
+      <p class="label section-label">Sobre mí</p>
+      <h2>Programación primero,<br>con arte y QA</h2>
       <p>
-        Me muevo entre el código, el arte y el testing porque creo que entender
-        las tres capas de un videojuego te convierte en un profesional más completo.
+        Mi perfil principal es la programación de gameplay. Modelo y animo mis
+        propios personajes y pruebo lo que hago, porque entender las tres capas
+        de un videojuego me ayuda a trabajar mejor en equipo.
       </p>
       <p>
-        Actualmente en fase de formación activa, construyendo proyectos reales
-        para cada una de las áreas y documentando el proceso aquí.
+        Estoy en formación activa, construyendo proyectos completos y
+        documentando el proceso aquí.
       </p>
     </div>
 
     <div class="about-skills">
-      <!-- Añade o quita pills según tus skills reales -->
       <div class="skill-pill">
         <span class="skill-pill-dot" style="background:var(--dev-accent)"></span>
-        Unity · C# · Junior
+        Unity · C# · Sistemas de gameplay
       </div>
       <div class="skill-pill">
         <span class="skill-pill-dot" style="background:var(--dev-accent)"></span>
-        Backend · Python · Bases de datos
+        Git · GitHub · Documentación
       </div>
       <div class="skill-pill">
         <span class="skill-pill-dot" style="background:var(--art-accent)"></span>
-        Modelado 3D · Render · Animación
+        Blender · Modelado · Rig · Animación
       </div>
       <div class="skill-pill">
         <span class="skill-pill-dot" style="background:var(--art-accent)"></span>
@@ -122,11 +153,11 @@
       </div>
       <div class="skill-pill">
         <span class="skill-pill-dot" style="background:var(--qa-accent)"></span>
-        QA Testing · Bug reports · TestRail
+        QA · Bug reports · TestRail
       </div>
       <div class="skill-pill">
-        <span class="skill-pill-dot" style="background:var(--qa-accent)"></span>
-        Git · GitHub · Documentación
+        <span class="skill-pill-dot" style="background:var(--dev-accent)"></span>
+        Python · Bases de datos
       </div>
     </div>
 
@@ -138,7 +169,7 @@
     <div class="contact-text">
       <h2>Hablemos</h2>
       <p>
-        ¿Tienes un proyecto, una propuesta o simplemente quieres conectar?
+        ¿Tienes una oferta, un proyecto o quieres conectar?
         Puedes encontrarme aquí:
       </p>
     </div>
